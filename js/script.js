@@ -173,7 +173,8 @@
       if (Math.abs(dx) > 50) showEd(edCur + (dx < 0 ? 1 : -1));
     }, { passive: true });
 
-    showEd(0);
+    // Open on the latest edition
+    showEd(edSlides.length - 1);
   }
 
   /* ---- Mobile nav ---- */
